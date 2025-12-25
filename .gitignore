@@ -1,0 +1,54 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Server
+server/venv/
+server/.env
+
+# Android
+android/VoxyApp/.gradle/
+android/VoxyApp/build/
+android/VoxyApp/app/build/
+android/VoxyApp/local.properties
+android/VoxyApp/*.iml
+android/VoxyApp/.idea/
+android/VoxyApp/captures/
+android/VoxyApp/.externalNativeBuild/
+android/VoxyApp/.cxx/
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

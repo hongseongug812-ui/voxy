@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Voxy</string>
+    <string name="notification_channel_name">Translation Service</string>
+    <string name="notification_channel_description">Real-time voice translation service</string>
+    <string name="notification_title">Voxy Translation Active</string>
+    <string name="notification_text">Translating in background...</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+</resources>
